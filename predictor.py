@@ -10,7 +10,7 @@ logging.basicConfig(
     format="%(asctime)s | %(levelname)s | %(message)s",
     handlers=[
         logging.StreamHandler(),
-        logging.FileHandler("/Users/alakooky/Downloads/Programming/Data Analysis/Python/NOTEBOOK_TO_SCRIPT/log/app.log")
+        logging.FileHandler("log/app.log")
     ]
 )
 
