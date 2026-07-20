@@ -2,8 +2,7 @@ import pandas as pd
 from joblib import load
 import logging
 
-
-MODEL_PATH = "/Users/alakooky/Downloads/Programming/Data Analysis/Python/NOTEBOOK_TO_SCRIPT/model_dir/diabetes_pipeline_trained.joblib"
+MODEL_PATH = "model_dir/diabetes_pipeline_trained.joblib"
 
 logging.basicConfig(
     level=logging.INFO,
