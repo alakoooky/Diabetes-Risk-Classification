@@ -8,7 +8,8 @@ st.set_page_config(
 )
 
 st.title("🩺Diabetes Prediction App")
-st.write("Click button to predict your diabetes status")
+st.write("Enter sample dataset features to view the model classification.")
+st.caption("Educational demonstration only — not a medical diagnosis or healthcare decision tool.")
 
 # new_data = {
 #     "Pregnancies": 2,
