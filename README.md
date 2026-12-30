@@ -48,8 +48,8 @@ Runtime logs and local environment files are generated locally and are intention
 ### 1. Clone and enter the project
 
 ```bash
-git clone https://github.com/alakoooky/Diabetes-Risk-Classification.git
-cd Diabetes-Risk-Classification
+git clone https://github.com/alakoooky/NOTEBOOK_TO_SCRIPT.git
+cd NOTEBOOK_TO_SCRIPT
 ```
 
 ### 2. Create an environment and install dependencies
